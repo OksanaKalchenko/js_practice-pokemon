@@ -3,10 +3,35 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/styles.css" />
-    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Pokemons</title>
   </head>
-  <body>
+  <body class="page">
+    <h1 class="title">Поиск покемона</h1>
+    <form class="form">
+      <input
+        type="text"
+        class="form__input"
+        placeholder="Введите имя покемона..."
+      />
+      <button class="form__button">Найти</button>
+    </form>
+    <div class="content no_visible">
+      <div class="content__title"></div>
+      <img src="" class="content__img" />
+      <div class="content__data">
+        <div class="content__data-title">Характеристики</div>
+        <div class="content__data-container">
+          <div class="content__data-weight">
+            Вес: <span class="weight"></span>
+          </div>
+          <div class="content__data-height">
+            Рост: <span class="height"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="content__error no_visible"></div>
     <script src="./index.js"></script>
   </body>
 </html>
